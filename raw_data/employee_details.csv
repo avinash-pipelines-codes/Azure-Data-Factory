@@ -1,0 +1,11 @@
+EMP_ID,FIRST_NAME,LAST_NAME,EMAIL,DEPARTMENT,DESIGNATION,LOCATION,JOINING_DATE,SALARY
+1001,Avinash,Panchal,avinash.p@company.com,Data Engineering,Senior Lead,Mumbai,2021-03-15,1250000
+1002,Pooja,Sharma,pooja.s@company.com,HR,HR Manager,Mumbai,2019-06-01,850000
+1003,Rahul,Verma,rahul.v@company.com,Data Engineering,Data Engineer,Pune,2022-01-10,950000
+1004,Priya,Nair,priya.n@company.com,Finance,Financial Analyst,Bangalore,2020-11-20,900000
+1005,Amit,Patil,amit.p@company.com,DevOps,DevOps Engineer,Mumbai,2021-08-01,1050000
+1006,Sneha,Kulkarni,sneha.k@company.com,Data Engineering,Data Analyst,Pune,2023-02-15,720000
+1007,Vikram,Deshmukh,vikram.d@company.com,IT Operations,System Admin,Mumbai,2018-04-12,800000
+1008,Neha,Joshi,neha.j@company.com,Finance,Senior Analyst,Bangalore,2021-12-01,980000
+1009,Sanjay,Gupta,sanjay.g@company.com,DevOps,Cloud Architect,Mumbai,2017-09-05,1400000
+1010,Ananya,Rao,ananya.r@company.com,HR,HR Associate,Pune,2023-07-10,600000
